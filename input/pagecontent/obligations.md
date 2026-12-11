@@ -1,3 +1,7 @@
+{::comment}
+This page starts with HTML: this comment keeps the published markdown from starting with a tag.
+{:/comment}
+
 
 <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
  <blockquote class="stu-note">
